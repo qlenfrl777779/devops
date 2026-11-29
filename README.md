@@ -1,4 +1,4 @@
-git statusgit status# DevOps
+# DevOps
 
 2026-2 DevOps
 
@@ -12,3 +12,4 @@ git statusgit status# DevOps
 - [9주차 - 쿠버네티스](./week09/)
 - [10주차 - 쿠버네티스 배포와 서비스](./week10/)
 - [11주차 - 쿠버네티스 설정과 상태 점검](./week11/)
+- [12주차 - 깃허브 액션](./week12/)
