@@ -1,4 +1,4 @@
-git status# DevOps
+git statusgit status# DevOps
 
 2026-2 DevOps
 
@@ -11,3 +11,4 @@ git status# DevOps
 - [7주차 - Docker Compose](./week07/)
 - [9주차 - 쿠버네티스](./week09/)
 - [10주차 - 쿠버네티스 배포와 서비스](./week10/)
+- [11주차 - 쿠버네티스 설정과 상태 점검](./week11/)
